@@ -407,10 +407,11 @@ footer {
 
 /* Penepatan Fieldset & legend */
 .form-fieldset {
-    border: 1px solid var(--border-color);
+    border: 2px solid var(--border-color);
     border-radius: 8px;
     margin-bottom: 25px;
-    background-color:#fafafa;
+    padding: 22px;
+    background-color:#e9e1e1;
 }
 
 .form-fieldset legend {
